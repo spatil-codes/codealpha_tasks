@@ -20,7 +20,7 @@ This repository presents the four Java projects I completed as part of my intern
 ## Repository Structure
 
 ```
-CodeAlpha_JavaProgramming/
+codealpha_tasks/
 ├── README.md
 ├── Task1_StudentGradeTracker/
 │   └── Main.java
