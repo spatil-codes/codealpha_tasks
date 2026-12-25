@@ -1,14 +1,13 @@
 # CodeAlpha Java Programming Internship
 
-This repository presents the four Java projects I completed as part of my internship at CodeAlpha. Every project is a console application kept in a separate folder.
-
+This repository presents the four Java projects I completed as part of my internship at CodeAlpha. Each project is kept in a separate folder.
 ## Projects
 
 | No. | Project | Overview | Source |
 |-----|---------|----------|--------|
 | 1 | Student Grade Tracker | Manages student details and grades, with records stored in a text file | [View](Task1_StudentGradeTracker) |
 | 2 | Stock Trading Platform | Simulates stock trading with a market and a user portfolio, and saves trading data to a file | [View](Task2_StockTradingPlatform) |
-| 3 | AI Chatbot | Reads the user's messages and replies to them | [View](Task3_AIChatbot) |
+| 3 | AI Chatbot | Student help desk chatbot with a Swing window that answers college FAQs using keyword matching  | [View](Task3_AIChatbot) |
 | 4 | Hotel Reservation System | Manages room categories, bookings and payments, and saves booking data to a file | [View](Task4_HotelReservation) |
 
 ## How to Run
